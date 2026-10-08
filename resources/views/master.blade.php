@@ -214,6 +214,7 @@
     @yield('content-maçon')
     @yield('content-electricien')
     @yield('content-entrepreneur')
+    @yield('content-qualification-btp')
 
 
     <!-- Footer -->
@@ -277,6 +278,15 @@
                                 href="{{ url('/assurance-decennale-plombier') }}"
                                 class="text-dark-400 hover:text-dark transition-colors">
                                Assurance décennale plombier et chauffagiste
+                            </a>
+                            
+                        </li>
+                        <li>
+                            <a
+                                href="{{ url('/qualification-certification-btp') }}"
+                                class="text-dark-400 hover:text-dark transition-colors">
+                               Qualification et certification BTP
+
                             </a>
                             
                         </li>
