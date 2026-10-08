@@ -47,6 +47,11 @@ Route::get('/assurance-decennale-plombier', function () {
     return view('layout.plombier');
 });
 
+Route::get('/assurance-decennale-plombier-chauffagiste', function () {
+
+    return view('layout.plombier');
+});
+
 Route::get('/assurance-decennale-macon', function () {
 
     return view('layout.maçon');

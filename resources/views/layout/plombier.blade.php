@@ -266,6 +266,111 @@
       <div class="faq-item border border-gray-200 rounded-xl p-6">
         <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
           <span>
+            <i class="fas fa-leaf text-yellow-500 mr-2"></i>
+            La qualification RGE est-elle obligatoire pour un plombier chauffagiste ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">
+            La mention RGE (Reconnu Garant de l'Environnement) n'est <strong>pas une obligation générale</strong> pour exercer le métier de
+            plombier-chauffagiste. En revanche, elle est exigée pour que les clients bénéficient de certaines aides à la rénovation énergétique,
+            lorsque le dispositif et les travaux concernés le prévoient. La qualification doit correspondre aux travaux réalisés. Elle ne
+            garantit pas, à elle seule, l'attribution d'une aide : les autres conditions du dispositif doivent également être respectées.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-shield-alt text-yellow-500 mr-2"></i>
+            La qualification RGE remplace-t-elle l'assurance décennale ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">
+            <strong>Non.</strong> La qualification RGE atteste des compétences de l'entreprise pour certains travaux de rénovation énergétique.
+            L'assurance décennale couvre sa responsabilité décennale dans les conditions prévues au contrat. Un plombier-chauffagiste RGE doit
+            vérifier que les activités réalisées, comme l'installation de pompes à chaleur, sont bien déclarées et couvertes. L'obtention
+            d'une qualification RGE n'étend pas automatiquement les garanties d'assurance.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-search text-yellow-500 mr-2"></i>
+            Comment vérifier la qualification RGE d'un plombier-chauffagiste ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">
+            Consultez l'annuaire officiel France pour vérifier les domaines de travaux et la validité de la qualification de l'entreprise.
+            Demandez également son attestation d'assurance décennale et vérifiez qu'elle couvre les activités concernées. Le certificat RGE
+            et l'attestation d'assurance sont deux documents complémentaires.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-tools text-yellow-500 mr-2"></i>
+            Quels travaux un plombier-chauffagiste RGE peut-il réaliser ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">
+            Selon les catégories inscrites sur son certificat, la qualification RGE d'un plombier-chauffagiste peut notamment concerner
+            l'installation de pompes à chaleur pour le chauffage, de chauffe-eau thermodynamique ou de systèmes solaires thermiques.
+            La mention RGE porte sur des domaines précis : une entreprise qualifiée pour un équipement ne l'est pas automatiquement pour
+            tous les travaux de rénovation énergétique. Vérifiez que la qualification correspond aux travaux prévus.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 5 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-file-contract text-yellow-500 mr-2"></i>
+            Faut-il adapter son assurance décennale avant d'installer des pompes à chaleur ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">
+            Avant de commencer l'installation de pompes à chaleur, vérifiez auprès de votre assureur que cette activité est déclarée et
+            couverte par votre contrat d'assurance décennale. Une assurance souscrite pour la plomberie ne couvre pas automatiquement la pose
+            de pompes à chaleur. Si cette activité n'entre pas dans les garanties du contrat, une adaptation est nécessaire avant l'ouverture
+            du chantier. Vérifiez également les équipements et les techniques couverts, même si votre entreprise possède déjà une
+            qualification RGE.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 6 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
             <i class="fas fa-gavel text-yellow-500 mr-2"></i>
             L'assurance décennale est-elle obligatoire pour un plombier auto-entrepreneur ?
           </span>
@@ -281,7 +386,7 @@
         </div>
       </div>
 
-      <!-- FAQ 2 -->
+      <!-- FAQ 7 -->
       <div class="faq-item border border-gray-200 rounded-xl p-6">
         <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
           <span>
@@ -301,7 +406,7 @@
         </div>
       </div>
 
-      <!-- FAQ 3 -->
+      <!-- FAQ 8 -->
       <div class="faq-item border border-gray-200 rounded-xl p-6">
         <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
           <span>
@@ -320,6 +425,11 @@
         </div>
       </div>
 
+    </div>
+
+    <div
+      id="faq-pagination"
+      class="flex justify-center items-center gap-2 mt-10 flex-wrap">
     </div>
 
   </div>
@@ -355,5 +465,83 @@
   </div>
 
 </main>
+
+@endsection
+
+@section('schema')
+@verbatim
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "La qualification RGE est-elle obligatoire pour un plombier chauffagiste ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La mention RGE (Reconnu Garant de l'Environnement) n'est pas une obligation générale pour exercer le métier de plombier-chauffagiste. En revanche, elle est exigée pour que les clients bénéficient de certaines aides à la rénovation énergétique, lorsque le dispositif et les travaux concernés le prévoient. La qualification doit correspondre aux travaux réalisés. Elle ne garantit pas, à elle seule, l'attribution d'une aide : les autres conditions du dispositif doivent également être respectées."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La qualification RGE remplace-t-elle l'assurance décennale ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. La qualification RGE atteste des compétences de l'entreprise pour certains travaux de rénovation énergétique. L'assurance décennale couvre sa responsabilité décennale dans les conditions prévues au contrat. Un plombier-chauffagiste RGE doit vérifier que les activités réalisées, comme l'installation de pompes à chaleur, sont bien déclarées et couvertes. L'obtention d'une qualification RGE n'étend pas automatiquement les garanties d'assurance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment vérifier la qualification RGE d'un plombier-chauffagiste ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Consultez l'annuaire officiel France pour vérifier les domaines de travaux et la validité de la qualification de l'entreprise. Demandez également son attestation d'assurance décennale et vérifiez qu'elle couvre les activités concernées. Le certificat RGE et l'attestation d'assurance sont deux documents complémentaires."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quels travaux un plombier-chauffagiste RGE peut-il réaliser ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selon les catégories inscrites sur son certificat, la qualification RGE d'un plombier-chauffagiste peut notamment concerner l'installation de pompes à chaleur pour le chauffage, de chauffe-eau thermodynamique ou de systèmes solaires thermiques. La mention RGE porte sur des domaines précis : une entreprise qualifiée pour un équipement ne l'est pas automatiquement pour tous les travaux de rénovation énergétique. Vérifiez que la qualification correspond aux travaux prévus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Faut-il adapter son assurance décennale avant d'installer des pompes à chaleur ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avant de commencer l'installation de pompes à chaleur, vérifiez auprès de votre assureur que cette activité est déclarée et couverte par votre contrat d'assurance décennale. Une assurance souscrite pour la plomberie ne couvre pas automatiquement la pose de pompes à chaleur. Si cette activité n'entre pas dans les garanties du contrat, une adaptation est nécessaire avant l'ouverture du chantier. Vérifiez également les équipements et les techniques couverts, même si votre entreprise possède déjà une qualification RGE."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L'assurance décennale est-elle obligatoire pour un plombier auto-entrepreneur ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, absolument. Dès que vos travaux touchent à la structure ou aux éléments indissociables du bâti (canalisations encastrées, chauffage central...), l'assurance décennale est une obligation légale, quel que soit votre statut."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La RC Pro est-elle incluse dans l'assurance décennale ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non, mais elle est souvent proposée en complément et est fortement recommandée. La RC Pro couvre les dommages que vous pourriez causer à des tiers pendant vos travaux (ex: un dégât des eaux chez un voisin en cours de chantier), tandis que la décennale couvre les dommages après la fin des travaux."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Puis-je payer mon assurance décennale mensuellement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, la plupart de nos partenaires assureurs proposent des facilités de paiement avec un fractionnement mensuel, trimestriel ou semestriel de votre prime annuelle pour mieux gérer votre trésorerie."
+      }
+    }
+  ]
+}
+</script>
 
 @endsection
