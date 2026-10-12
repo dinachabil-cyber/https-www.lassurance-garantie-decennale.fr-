@@ -83,6 +83,7 @@ Route::post('/assurance-decennale-macon', 'App\Http\Controllers\HomeController@m
 Route::post('/assurance-decennale-electricien', 'App\Http\Controllers\HomeController@electricien');
 Route::post('/assurance-decennale-resilie-non-paiement', 'App\Http\Controllers\HomeController@resilie');
 Route::post('/assurance-decennale-reprise-du-passe', 'App\Http\Controllers\HomeController@reprise');
+Route::post('/garantie-decennale-toiture', 'App\Http\Controllers\HomeController@toiture');
 
 
 
