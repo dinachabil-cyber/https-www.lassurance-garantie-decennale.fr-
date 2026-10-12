@@ -215,9 +215,10 @@
     @yield('content-electricien')
     @yield('content-entrepreneur')
     @yield('content-qualification-btp')
+    @yield('content-toiture')
 
 
-    <!-- Footer -->
+     <!-- Footer -->
     <footer class="bg-yellow-300 bg-yellow-300 bg-amber-400  text-dark mt-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -290,15 +291,24 @@
                             </a>
                             
                         </li>
-                        <li>
-                            <a
-                                href="{{ url('/assurance-decennale-reprise-du-passe') }}"
-                                class="text-dark-400 hover:text-dark transition-colors">
-                               Reprise du Passé Assurance Décennale
+                         <li>
+                             <a
+                                 href="{{ url('/assurance-decennale-reprise-du-passe') }}"
+                                 class="text-dark-400 hover:text-dark transition-colors">
+                                Reprise du Passé Assurance Décennale
 
-                            </a>
-                            
-                        </li>
+                             </a>
+                             
+                         </li>
+                         <li>
+                             <a
+                                 href="{{ url('/garantie-decennale-toiture') }}"
+                                 class="text-dark-400 hover:text-dark transition-colors">
+                                Garantie décennale toiture
+
+                             </a>
+                             
+                         </li>
                     </ul>
                 </div>
                 <div>

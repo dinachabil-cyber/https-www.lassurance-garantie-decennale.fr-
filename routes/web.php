@@ -66,6 +66,11 @@ Route::get('/qualification-certification-btp', function () {
     return view('layout.qualification-btp');
 });
 
+Route::get('/garantie-decennale-toiture', function () {
+
+    return view('layout.toiture');
+});
+
 Route::get('/prix-assurance-decennale-auto-entrepreneur', function () {
 
     return view('layout.entrepreneur');
