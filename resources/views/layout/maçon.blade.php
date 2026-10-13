@@ -100,7 +100,7 @@
       </div>
 
       <!-- Right side - Form -->
-      <div class="bg-white/95 backdrop-blur-sm rounded-xl shadow-xl overflow-hidden border border-white/20 order-1 lg:order-2 lg:col-span-1 flex flex-col h-full">
+      <div id="form" class="bg-white/95 backdrop-blur-sm rounded-xl shadow-xl overflow-hidden border border-white/20 order-1 lg:order-2 lg:col-span-1 flex flex-col h-full">
         <div class="bg-amber-400 px-6 py-4 flex-shrink-0">
           <h3 class="text-xm font-semibold text-dark flex items-center">
             <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -321,7 +321,7 @@
       </div>
     </div>
     <div class="text-center">
-      <a href="/" class="inline-block bg-yellow-100 text-dark font-bold py-3 px-8 rounded-xl hover:bg-yellow-400 transition-all transform hover:scale-105 shadow-lg">
+      <a href="#form" class="inline-block bg-yellow-100 text-dark font-bold py-3 px-8 rounded-xl hover:bg-yellow-400 transition-all transform hover:scale-105 shadow-lg">
         <i class="fas fa-calculator mr-2"></i>
         Tarif assurance décennale maçon personnalisé  
       </a>
@@ -365,7 +365,7 @@
       </div>
     </div>
     <div class="text-center">
-      <a href="/" class="inline-block bg-yellow-100 text-dark font-bold py-3 px-8 rounded-xl hover:bg-yellow-400 transition-all transform hover:scale-105 shadow-lg">
+      <a href="#form" class="inline-block bg-yellow-100 text-dark font-bold py-3 px-8 rounded-xl hover:bg-yellow-400 transition-all transform hover:scale-105 shadow-lg">
         <i class="fas fa-calculator mr-2"></i>
          Obtenez votre attestation assurance décennale maçon  
       </a>
@@ -509,7 +509,7 @@
         En tant que maçon, vous êtes responsable de la structure. Ne laissez pas un défaut de fondation ou   
 une malfaçon compromettre votre entreprise.  
       </p>
-      <a href="/" class="inline-block bg-yellow-100 text-dark font-bold py-3 px-8 rounded-xl hover:bg-yellow-400 transition-all transform hover:scale-105 shadow-lg">
+      <a href="" class="inline-block bg-yellow-100 text-dark font-bold py-3 px-8 rounded-xl hover:bg-yellow-400 transition-all transform hover:scale-105 shadow-lg">
         <i class="fas fa-calculator mr-2"></i>
         Devis Assurance décennale maçon personnalisé — À partir de 2 500€/an
       </a>
@@ -529,7 +529,7 @@ une malfaçon compromettre votre entreprise.
         ou une malfaçon compromettre votre entreprise.
       </p>
       <div class="space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:justify-center">
-        <a href="/" class="inline-block bg-dark text-yellow-400 font-bold py-4 px-10 rounded-2xl hover:bg-primary transition-all transform hover:scale-105 shadow-2xl">
+        <a href="#form" class="inline-block bg-dark text-yellow-400 font-bold py-4 px-10 rounded-2xl hover:bg-primary transition-all transform hover:scale-105 shadow-2xl">
           <i class="fas fa-calculator mr-2"></i>
           Obtenir mon devis spécialisé
         </a>
