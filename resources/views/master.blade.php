@@ -216,6 +216,7 @@
     @yield('content-entrepreneur')
     @yield('content-qualification-btp')
     @yield('content-toiture')
+    @yield('content-carrelage')
 
 
      <!-- Footer -->
@@ -300,15 +301,24 @@
                              </a>
                              
                          </li>
-                         <li>
-                             <a
-                                 href="{{ url('/garantie-decennale-toiture') }}"
-                                 class="text-dark-400 hover:text-dark transition-colors">
+                        <li>
+                            <a
+                                href="{{ url('/garantie-decennale-toiture') }}"
+                                class="text-dark-400 hover:text-dark transition-colors">
                                 Garantie décennale toiture
 
-                             </a>
-                             
-                         </li>
+                            </a>
+                              
+                        </li>
+                        <li>
+                            <a
+                                href="{{ url('/assurance-decennale-carrelage') }}"
+                                class="text-dark-400 hover:text-dark transition-colors">
+                                Assurance décennale carrelage
+
+                            </a>
+                              
+                        </li>
                     </ul>
                 </div>
                 <div>

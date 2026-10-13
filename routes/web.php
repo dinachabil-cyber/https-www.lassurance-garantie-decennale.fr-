@@ -71,6 +71,11 @@ Route::get('/garantie-decennale-toiture', function () {
     return view('layout.toiture');
 });
 
+Route::get('/assurance-decennale-carrelage', function () {
+
+    return view('layout.carrelage');
+});
+
 Route::get('/prix-assurance-decennale-auto-entrepreneur', function () {
 
     return view('layout.entrepreneur');
@@ -84,6 +89,7 @@ Route::post('/assurance-decennale-electricien', 'App\Http\Controllers\HomeContro
 Route::post('/assurance-decennale-resilie-non-paiement', 'App\Http\Controllers\HomeController@resilie');
 Route::post('/assurance-decennale-reprise-du-passe', 'App\Http\Controllers\HomeController@reprise');
 Route::post('/garantie-decennale-toiture', 'App\Http\Controllers\HomeController@toiture');
+Route::post('/assurance-decennale-carrelage', 'App\Http\Controllers\HomeController@carrelage');
 
 
 
