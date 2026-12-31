@@ -12,14 +12,15 @@ reprise du passé assurance décennale, antériorité assurance décennale, déc
 
 @section('canonical')
 <link rel="canonical" href="https://lassurance-garantie-decennale.fr/assurance-decennale-reprise-du-passe/">
-@endsection
+@endsection    
 
 @section('og_meta')
 <meta property="og:title" content="Assurance décennale reprise du passé : Protégez vos chantiers antérieurs | Devis gratuit">
+<meta property="og:image" content="https://lassurance-garantie-decennale.fr/image/assurance-decinale.webp">
 <meta property="og:description" content="Assurance décennale reprise du passé : couvrez l'intégralité de vos travaux antérieurs. Clause d'antériorité, changement d'assureur, période non assurée. Devis personnalisé gratuit.">
 <meta property="og:keywords" content="reprise du passé assurance décennale, antériorité assurance décennale, décennale couverture anciens chantiers, assurance décennale rétroactive, décennale rachat période non-couverte">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://lassurance-garantie-decennale.fr/assurance-decennale-reprise-du-passe/">
+<meta property="og:url" content="{{ url()->current() }}">
 @endsection
 
 
@@ -391,6 +392,119 @@ reprise du passé assurance décennale, antériorité assurance décennale, déc
 
     <div id="faq-container" class="space-y-6">
 
+      <!-- FAQ nouvelle 1 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-question-circle text-yellow-500 mr-2"></i>
+            Qu'est-ce que le rachat de passé en cas de sinistre décennal sur un ancien chantier non couvert ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">Le contrat avec reprise du passé garantit les sinistres révélés après sa souscription, même si les travaux ont été réalisés avant. Pour un ancien chantier resté sans assurance, la prise en charge dépend de l'examen du risque par l'assureur. Un sinistre déjà déclaré ou connu de l'assuré avant la signature reste exclu. Pour étudier la situation de vos chantiers antérieurs, contactez notre équipe, qui analysera avec vous leur éligibilité. L'article L. 243-1-1 du Code des assurances encadre le champ de l'obligation d'assurance.</p>
+        </div>
+      </div>
+
+      <!-- FAQ nouvelle 2 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-question-circle text-yellow-500 mr-2"></i>
+            Quelle assurance décennale reprise du passé choisir quand l'ancien contrat a été souscrit auprès d'un assureur en faillite ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">Un assureur en liquidation ne laisse pas l'artisan sans protection : les garanties déjà acquises sur les chantiers réceptionnés restent mobilisables, et le Fonds de garantie des assurances obligatoires de dommages (FGAO) peut intervenir selon la situation. Pour les nouveaux chantiers, il faut un nouveau contrat, avec une assurance décennale reprise du passé si des ouvrages antérieurs restent non couverts. Transmettez-nous le dernier avis d'échéance et l'attestation obtenue, nos experts évalueront les solutions disponibles. Le FGAO est détaillé sur service-public.fr et auprès de l'ACPR.</p>
+        </div>
+      </div>
+
+      <!-- FAQ nouvelle 3 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-question-circle text-yellow-500 mr-2"></i>
+            Pourquoi un assureur applique-t-il une franchise plus élevée sur une assurance décennale reprise du passé ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">La franchise est plus élevée parce que l'assureur reprend des chantiers qu'il n'a pas pu contrôler à l'origine. Il compense ainsi l'aléa lié à l'absence d'historique vérifié. Elle atteint fréquemment plusieurs milliers d'euros par sinistre, contre quelques centaines sur un contrat classique. Négociable selon la qualité des justificatifs fournis, elle diminue souvent lorsque l'artisan présente des procès-verbaux de réception et des factures détaillées. Faites étudier votre dossier par notre équipe pour comparer plusieurs niveaux de franchise. Les conditions figurent aux conditions particulières du contrat, conformément à l'article L. 112-4 du Code des assurances.</p>
+        </div>
+      </div>
+
+      <!-- FAQ nouvelle 4 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-question-circle text-yellow-500 mr-2"></i>
+            Combien de temps dure la garantie d'une assurance décennale reprise du passé après la fin du contrat ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">La garantie s'éteint dix ans après la réception de l'ouvrage, indépendamment de la résiliation du contrat. Le contrat décennal fonctionne en base réclamation : il couvre les travaux réceptionnés pendant sa période de validité, même après son terme. Prenons un chantier réceptionné en cours de contrat : un désordre apparu huit ans plus tard reste couvert. Pour sécuriser vos anciens ouvrages, demandez à nos experts de vérifier la rédaction de votre clause. Cette durée résulte de l'article 1792-4-1 du Code civil, rappelé sur service-public.fr.</p>
+        </div>
+      </div>
+
+      <!-- FAQ nouvelle 5 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-question-circle text-yellow-500 mr-2"></i>
+            Comment souscrire une assurance décennale reprise du passé quand on a travaillé sans attestation ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">Il faut constituer un dossier recensant les chantiers sans assurance : date de réception, nature des travaux, montant, coordonnées du maître d'ouvrage. L'assureur évalue ensuite chaque ouvrage et décide de l'accepter ou de l'exclure. Comptez généralement quelques semaines d'instruction, avec parfois une surprime. Si vous êtes dans cette situation, déposez votre dossier auprès de notre équipe pour lancer l'étude avec des assureurs spécialisés. Souscrire reste obligatoire pour les chantiers à venir, selon l'article L. 241-1 du Code des assurances.</p>
+        </div>
+      </div>
+
+      <!-- FAQ nouvelle 6 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-question-circle text-yellow-500 mr-2"></i>
+            Quelle différence entre l'assurance décennale reprise du passé et la reprise de l'ancienneté d'un précédent contrat ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">La reprise du passé garantit des ouvrages antérieurs non assurés, alors que la reprise d'ancienneté fait simplement hériter l'artisan de l'historique de son ancien contrat. Dans le premier cas, l'assureur prend un risque rétroactif et tarife en conséquence. Dans le second, il s'appuie sur un relevé de sinistralité récent, souvent sur trois à cinq ans, ce qui facilite l'accès à un tarif plus favorable. Pour identifier votre cas, interrogez nos experts avec votre relevé d'informations. Ce document est exigé par l'assureur au titre de l'article A. 335-1 du Code des assurances, selon la liste de la FFA.</p>
+        </div>
+      </div>
+
+      <!-- FAQ nouvelle 7 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-question-circle text-yellow-500 mr-2"></i>
+            Un maître d'ouvrage peut-il exiger une assurance décennale reprise du passé avant la vente d'un bien ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">Le maître d'ouvrage peut demander l'attestation décennale des constructeurs, mais il ne peut pas imposer une reprise du passé à l'artisan. Lors d'une vente dans les dix ans suivant la réception, l'acquéreur bénéficie de la garantie et le vendeur doit donc justifier de l'assurance. Un notaire réclame ainsi l'attestation avant la signature de l'acte. Si un tel contrôle approche, adressez-vous à notre équipe afin de régulariser les ouvrages concernés. L'article L. 243-2 du Code des assurances précise cette obligation, qu'ORIAS permet de recouper pour l'intermédiaire.</p>
+        </div>
+      </div>
+
+
       <!-- FAQ 1 -->
       <div class="faq-item border border-gray-200 rounded-xl p-6">
         <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
@@ -488,9 +602,69 @@ reprise du passé assurance décennale, antériorité assurance décennale, déc
 
     </div>
 
+    <!-- FAQ Pagination -->
+    <nav id="faq-pagination" class="flex flex-wrap items-center justify-center gap-2 mt-8" aria-label="Pagination des questions fréquentes">
+      <button type="button" id="faq-prev" class="px-4 py-2 rounded-lg border border-gray-300 text-gray-700 hover:bg-gray-100 disabled:opacity-40 disabled:cursor-not-allowed">Précédent</button>
+      <div id="faq-page-numbers" class="flex flex-wrap items-center justify-center gap-2"></div>
+      <button type="button" id="faq-next" class="px-4 py-2 rounded-lg border border-gray-300 text-gray-700 hover:bg-gray-100 disabled:opacity-40 disabled:cursor-not-allowed">Suivant</button>
+    </nav>
+    <p id="faq-page-info" class="text-sm text-gray-500 text-center mt-3" aria-live="polite"></p>
+
   </div>
 
   @include('layout.faq-assets')
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const container = document.getElementById('faq-container');
+      const pagination = document.getElementById('faq-pagination');
+      if (!container || !pagination) return;
+
+      const items = Array.from(container.querySelectorAll('.faq-item'));
+      const perPage = 5;
+      const totalPages = Math.max(1, Math.ceil(items.length / perPage));
+      let currentPage = 1;
+      const numbers = document.getElementById('faq-page-numbers');
+      const prev = document.getElementById('faq-prev');
+      const next = document.getElementById('faq-next');
+      const info = document.getElementById('faq-page-info');
+
+      function renderPage() {
+        const start = (currentPage - 1) * perPage;
+        const end = start + perPage;
+        items.forEach((item, index) => {
+          item.style.display = index >= start && index < end ? '' : 'none';
+        });
+
+        numbers.innerHTML = '';
+        for (let page = 1; page <= totalPages; page++) {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.textContent = page;
+          button.className = 'min-w-10 px-3 py-2 rounded-lg border transition-colors ' +
+            (page === currentPage ? 'bg-amber-400 border-amber-400 text-gray-900 font-bold' : 'border-gray-300 text-gray-700 hover:bg-gray-100');
+          button.setAttribute('aria-label', 'Page ' + page);
+          if (page === currentPage) button.setAttribute('aria-current', 'page');
+          button.addEventListener('click', function () { currentPage = page; renderPage(); });
+          numbers.appendChild(button);
+        }
+
+        prev.disabled = currentPage === 1;
+        next.disabled = currentPage === totalPages;
+        info.textContent = 'Affichage de ' + (start + 1) + ' à ' + Math.min(end, items.length) + ' sur ' + items.length + ' questions';
+      }
+
+      prev.addEventListener('click', function () {
+        if (currentPage > 1) { currentPage--; renderPage(); }
+      });
+      next.addEventListener('click', function () {
+        if (currentPage < totalPages) { currentPage++; renderPage(); }
+      });
+
+      if (items.length <= perPage) pagination.style.display = 'none';
+      renderPage();
+    });
+  </script>
 
   <!-- Final CTA -->
   <div class="bg-amber-400 rounded-3xl p-12 text-dark text-center relative overflow-hidden">
@@ -532,6 +706,62 @@ reprise du passé assurance décennale, antériorité assurance décennale, déc
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Qu'est-ce que le rachat de passé en cas de sinistre décennal sur un ancien chantier non couvert ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le contrat avec reprise du passé garantit les sinistres révélés après sa souscription, même si les travaux ont été réalisés avant. Pour un ancien chantier resté sans assurance, la prise en charge dépend de l'examen du risque par l'assureur. Un sinistre déjà déclaré ou connu de l'assuré avant la signature reste exclu. Pour étudier la situation de vos chantiers antérieurs, contactez notre équipe, qui analysera avec vous leur éligibilité. L'article L. 243-1-1 du Code des assurances encadre le champ de l'obligation d'assurance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle assurance décennale reprise du passé choisir quand l'ancien contrat a été souscrit auprès d'un assureur en faillite ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un assureur en liquidation ne laisse pas l'artisan sans protection : les garanties déjà acquises sur les chantiers réceptionnés restent mobilisables, et le Fonds de garantie des assurances obligatoires de dommages (FGAO) peut intervenir selon la situation. Pour les nouveaux chantiers, il faut un nouveau contrat, avec une assurance décennale reprise du passé si des ouvrages antérieurs restent non couverts. Transmettez-nous le dernier avis d'échéance et l'attestation obtenue, nos experts évalueront les solutions disponibles. Le FGAO est détaillé sur service-public.fr et auprès de l'ACPR."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pourquoi un assureur applique-t-il une franchise plus élevée sur une assurance décennale reprise du passé ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La franchise est plus élevée parce que l'assureur reprend des chantiers qu'il n'a pas pu contrôler à l'origine. Il compense ainsi l'aléa lié à l'absence d'historique vérifié. Elle atteint fréquemment plusieurs milliers d'euros par sinistre, contre quelques centaines sur un contrat classique. Négociable selon la qualité des justificatifs fournis, elle diminue souvent lorsque l'artisan présente des procès-verbaux de réception et des factures détaillées. Faites étudier votre dossier par notre équipe pour comparer plusieurs niveaux de franchise. Les conditions figurent aux conditions particulières du contrat, conformément à l'article L. 112-4 du Code des assurances."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de temps dure la garantie d'une assurance décennale reprise du passé après la fin du contrat ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La garantie s'éteint dix ans après la réception de l'ouvrage, indépendamment de la résiliation du contrat. Le contrat décennal fonctionne en base réclamation : il couvre les travaux réceptionnés pendant sa période de validité, même après son terme. Prenons un chantier réceptionné en cours de contrat : un désordre apparu huit ans plus tard reste couvert. Pour sécuriser vos anciens ouvrages, demandez à nos experts de vérifier la rédaction de votre clause. Cette durée résulte de l'article 1792-4-1 du Code civil, rappelé sur service-public.fr."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment souscrire une assurance décennale reprise du passé quand on a travaillé sans attestation ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il faut constituer un dossier recensant les chantiers sans assurance : date de réception, nature des travaux, montant, coordonnées du maître d'ouvrage. L'assureur évalue ensuite chaque ouvrage et décide de l'accepter ou de l'exclure. Comptez généralement quelques semaines d'instruction, avec parfois une surprime. Si vous êtes dans cette situation, déposez votre dossier auprès de notre équipe pour lancer l'étude avec des assureurs spécialisés. Souscrire reste obligatoire pour les chantiers à venir, selon l'article L. 241-1 du Code des assurances."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle différence entre l'assurance décennale reprise du passé et la reprise de l'ancienneté d'un précédent contrat ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La reprise du passé garantit des ouvrages antérieurs non assurés, alors que la reprise d'ancienneté fait simplement hériter l'artisan de l'historique de son ancien contrat. Dans le premier cas, l'assureur prend un risque rétroactif et tarife en conséquence. Dans le second, il s'appuie sur un relevé de sinistralité récent, souvent sur trois à cinq ans, ce qui facilite l'accès à un tarif plus favorable. Pour identifier votre cas, interrogez nos experts avec votre relevé d'informations. Ce document est exigé par l'assureur au titre de l'article A. 335-1 du Code des assurances, selon la liste de la FFA."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Un maître d'ouvrage peut-il exiger une assurance décennale reprise du passé avant la vente d'un bien ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le maître d'ouvrage peut demander l'attestation décennale des constructeurs, mais il ne peut pas imposer une reprise du passé à l'artisan. Lors d'une vente dans les dix ans suivant la réception, l'acquéreur bénéficie de la garantie et le vendeur doit donc justifier de l'assurance. Un notaire réclame ainsi l'attestation avant la signature de l'acte. Si un tel contrôle approche, adressez-vous à notre équipe afin de régulariser les ouvrages concernés. L'article L. 243-2 du Code des assurances précise cette obligation, qu'ORIAS permet de recouper pour l'intermédiaire."
+      }
+    },
     {
       "@type": "Question",
       "name": "Quel est le coût d'une reprise du passé ?",
