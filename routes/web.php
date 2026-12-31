@@ -76,14 +76,20 @@ Route::get('/assurance-decennale-carrelage', function () {
     return view('layout.carrelage');
 });
 
-Route::get('/prix-assurance-decennale-auto-entrepreneur', function () {
+Route::get('/prix-assurance-decennale', function () {
+
+    return view('layout.prix-assurance-decennale');
+});
+
+Route::get('/assurance-decennale-auto-entrepreneur', function () {
 
     return view('layout.entrepreneur');
 });
 
  
 Route::post('/', 'App\Http\Controllers\HomeController@store');
-Route::post('/prix-assurance-decennale-auto-entrepreneur', 'App\Http\Controllers\HomeController@entrepreneur');
+Route::post('/prix-assurance-decennale', 'App\Http\Controllers\HomeController@prixAssuranceDecennale');
+Route::post('/assurance-decennale-auto-entrepreneur', 'App\Http\Controllers\HomeController@entrepreneur');
 Route::post('/assurance-decennale-macon', 'App\Http\Controllers\HomeController@macon');
 Route::post('/assurance-decennale-electricien', 'App\Http\Controllers\HomeController@electricien');
 Route::post('/assurance-decennale-resilie-non-paiement', 'App\Http\Controllers\HomeController@resilie');

@@ -6,7 +6,7 @@
 
 @section('canonical')
   @section('canonical')
-    <link rel="canonical" href="https://www.lassurance-garantie-decennale.fr/assurance-decennale-carrelage">
+    <link rel="canonical" href="https://lassurance-garantie-decennale.fr/assurance-decennale-carrelage/">
     <meta name="robots" content="index, follow">
   @endsection
   <meta name="robots" content="index, follow">
@@ -16,10 +16,10 @@
   <meta property="og:title" content="Assurance décennale carrelage : tout savoir sur vos obligations et garanties" />
   <meta property="og:description"
     content="Obligatoire avant tout chantier, l'assurance décennale carrelage protège le carreleur 10 ans après réception des travaux. Comparez les offres et obtenez votre devis." />
-  <meta property="og:url" content="https://www.lassurance-garantie-decennale.fr/assurance-decennale-carrelage" />
+  <meta property="og:url" content="https://lassurance-garantie-decennale.fr/assurance-decennale-carrelage/" />
   <meta property="og:type" content="website" />
   <meta property="og:image"
-    content="https://www.lassurance-garantie-decennale.fr/images/assurance-decennale-carrelage.jpg" />
+    content="https://lassurance-garantie-decennale.fr/images/assurance-decennale-carrelage.jpg" />
 @endsection
 
 {{-- Twitter dans sa propre section, séparée de og_meta --}}
@@ -29,7 +29,7 @@
   <meta name="twitter:title" content="Assurance décennale carrelage : tout savoir sur vos obligations et garanties">
   <meta name="twitter:description"
     content="Obligatoire avant tout chantier, l'assurance décennale carrelage protège le carreleur 10 ans après réception des travaux. Comparez les offres et obtenez votre devis.">
-  <meta name="twitter:url" content="https://www.lassurance-garantie-decennale.fr/assurance-decennale-carrelage">
+  <meta name="twitter:url" content="https://lassurance-garantie-decennale.fr/assurance-decennale-carrelage/">
 @endsection
 
 @section('content-carrelage')
@@ -504,7 +504,7 @@ Assurance décennale carrelage
   <div class="bg-white rounded-xl shadow-xl p-8 mb-12 lg:mb-20">
     <div class="text-center mb-8">
       <h2 class="text-2xl md:text-3xl font-bold text-gradient mb-8">
-        FAQ — Assurance décennale carrelage </h2>
+     VI.   FAQ — Assurance décennale carrelage </h2>
       <div class="w-16 lg:w-24 h-1 bg-amber-400 mx-auto rounded-full"></div>
     </div>
 
@@ -655,7 +655,7 @@ Assurance décennale carrelage
       </div>
 
       <h2 class="text-4xl font-bold mb-6 text-dark">
-        Devis assurance décenniale carrelage
+        Devis assurance décennale carrelage
       </h2>
 
       <p class="text-xl mb-8 text-dark/90 max-w-3xl mx-auto leading-relaxed">
@@ -704,7 +704,7 @@ Assurance décennale carrelage
               "headline": "Assurance décennale carrelage : obligation, garanties et tarifs",
               "description": "L'assurance décenniale carrelage est obligatoire pour tout carreleur avant l'ouverture de chantier. Découvrez les garanties couvertes, les exclusions et les tarifs pratiqués. Devis gratuit.",
               "inLanguage": "fr",
-              "url": "https://www.lassurance-garantie-decennale.fr/assurance-decennale-carrelage",
+              "url": "https://lassurance-garantie-decennale.fr/assurance-decennale-carrelage/",
               "author": {
                 "@type": "Organization",
                 "name": "Aksam Assurance"
@@ -714,10 +714,10 @@ Assurance décennale carrelage
                 "name": "Aksam Assurance",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://www.lassurance-garantie-decennale.fr/image/logo.png"
+                  "url": "https://lassurance-garantie-decennale.fr/image/logo.png"
                 }
               },
-              "image": "https://www.lassurance-garantie-decennale.fr/images/assurance-decennale-carrelage.jpg"
+              "image": "https://lassurance-garantie-decennale.fr/images/assurance-decennale-carrelage.jpg"
             },
             {
               "@type": "FAQPage",

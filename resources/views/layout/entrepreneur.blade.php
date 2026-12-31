@@ -9,7 +9,7 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
 @section('meta_keywords', 'assurance décennale auto-entrepreneur, assurance décennale micro-entrepreneur, tarif décennale auto-entrepreneur, garantie décennale BTP auto-entrepreneur')
 
 @section('canonical')
-<link rel="canonical" href="https://www.lassurance-garantie-decennale.fr/prix-assurance-decennale-auto-entrepreneur">
+<link rel="canonical" href="https://lassurance-garantie-decennale.fr/assurance-decennale-auto-entrepreneur/">
 @endsection
 
 @section('og_meta')
@@ -17,7 +17,7 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
 <meta property="og:description" content="Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4500€/an)  Facteurs de coût  Devis gratuit en 2 min  Comparez et économisez jusqu'à 40%">
 <meta property="og:type" content="website">
 <meta property="og:keywords" content="assurance décennale auto-entrepreneur, assurance décennale micro-entrepreneur, tarif décennale auto-entrepreneur, garantie décennale BTP auto-entrepreneur">
-<meta property="og:url" content="https://www.lassurance-garantie-decennale.fr/prix-assurance-decennale-auto-entrepreneur">
+<meta property="og:url" content="https://lassurance-garantie-decennale.fr/assurance-decennale-auto-entrepreneur/">
 @endsection
 
 
@@ -40,7 +40,7 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
                 
                 <i class="fas fa-hard-hat text-2xl text-dark"></i>
               </div>
-              <h1 class="text-4xl lg:text-5xl font-bold text-gradient mb-4">Prix Assurance Décennale&nbsp;&nbsp;Auto-Entrepreneur</h1>
+              <h1 class="text-4xl lg:text-5xl font-bold text-gradient mb-4">Assurance Décennale&nbsp;&nbsp;Auto-Entrepreneur</h1>
               <br>
               <p class="text-xl text-gray-600 mb-6 max-w-3xl mx-auto">
                 Guide Complet - Découvrez les tarifs moyens pour votre métier et obtenez un devis précis et compétitif en quelques clics.
@@ -434,13 +434,10 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
   </div>
 
   <!-- Questions Fréquentes -->
-  {{-- ================================================================ --}}
-  {{-- FAQ — [OPTIMISATION] 4 nouvelles questions ajoutées depuis le doc --}}
-  {{-- ================================================================ --}}
   <div class="bg-white rounded-xl shadow-xl p-8 mb-12 lg:mb-20">
     <div class="text-center mb-8">
       <h2 class="text-2xl md:text-3xl font-bold text-gradient mb-8">
-        Questions Fréquentes sur le Prix de la Décennale Auto-Entrepreneur
+        Questions Fréquentes sur l'Assurance Décennale Auto-Entrepreneur
       </h2>
       <div class="w-16 lg:w-24 h-1 bg-amber-400 mx-auto rounded-full"></div>
     </div>
@@ -448,6 +445,174 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
     <div id="faq-container" class="space-y-6">
 
       <!-- FAQ 1 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-shield-alt text-yellow-500 mr-2"></i>
+            C'est quoi l'assurance décennale auto-entrepreneur exactement ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">
+            L'assurance décennale auto-entrepreneur est un contrat couvrant les dommages compromettant la solidité d'un ouvrage ou le rendant impropre à sa destination, survenus dans les dix ans suivant la réception des travaux. Elle protège le maître d'ouvrage, indépendamment de toute faute prouvée.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            Même sous le régime de la micro-entreprise, le professionnel du bâtiment engage sa responsabilité personnelle sur une décennie entière. Un sinistre non couvert peut représenter plusieurs dizaines de milliers d'euros à sa charge. L'article 1792 du Code civil pose ce principe de responsabilité de plein droit, qui s'applique sans distinction de statut juridique.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            L'article 1792-1 du Code civil précise que cette responsabilité s'étend à tout constructeur ayant réalisé des travaux de construction, y compris les artisans indépendants. Voir aussi service-public.fr, rubrique « garantie décennale ».
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-euro-sign text-yellow-500 mr-2"></i>
+            Combien coûte une assurance décennale auto-entrepreneur selon le métier exercé ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">
+            Le tarif d'une assurance décennale auto-entrepreneur varie selon l'activité déclarée : il oscille généralement entre 800 et 2 500 euros par an pour un artisan sans antécédent de sinistre, avec un chiffre d'affaires inférieur à 150 000 euros.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            Un couvreur ou un maçon paiera davantage qu'un peintre, en raison d'une sinistralité statistiquement plus élevée sur les ouvrages porteurs. La déclaration précise des activités à l'assureur conditionne directement le calcul de la prime ; toute inexactitude peut entraîner une réduction d'indemnité, voire une nullité du contrat. Nos experts analysent votre profil de risque et vous soumettent plusieurs offres tarifées pour trouver la solution adaptée à votre situation.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            L'article L. 113-2 du Code des assurances impose à l'assuré de déclarer sincèrement toutes les circonstances connues lors de la souscription, sous peine des sanctions prévues à l'article L. 113-9.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-calendar-check text-yellow-500 mr-2"></i>
+            Un auto-entrepreneur nouvellement immatriculé doit-il souscrire sa décennale avant ou après la réception de son premier chantier ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">
+            La souscription doit impérativement intervenir avant l'ouverture du chantier, et non à la réception. L'attestation d'assurance décennale doit être remise au maître d'ouvrage dès le début des travaux, sans exception.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            Une immatriculation récente au registre du commerce ne dispense pas de cette obligation. En pratique, certains nouveaux auto-entrepreneurs supposent à tort que la garantie peut être souscrite rétroactivement. Or, aucun assureur ne couvre des travaux déjà entamés sans clause spécifique de reprise du passé, laquelle concerne uniquement des périodes d'activité antérieures couvertes. Prévoir un délai minimal de quarante-huit à soixante-douze heures ouvrées pour obtenir une attestation valide.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            L'article L. 241-1 du Code des assurances impose la souscription préalable à l'ouverture du chantier pour tout constructeur soumis à l'obligation d'assurance décennale.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-balance-scale text-yellow-500 mr-2"></i>
+            Quelle différence entre l'assurance décennale auto-entrepreneur et la responsabilité civile professionnelle ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">
+            L'assurance décennale auto-entrepreneur couvre les dommages structurels apparus dans les dix ans après réception, tandis que la responsabilité civile professionnelle prend en charge les dommages causés aux tiers pendant l'exécution des travaux, sans délai décennal.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            Ces deux garanties sont complémentaires et non substituables. Un dégât des eaux provoqué lors d'un chantier relève de la RC pro ; une fissure structurelle constatée trois ans après livraison relève de la décennale. Nombre d'auto-entrepreneurs du bâtiment confondent les deux couvertures et se retrouvent sans protection adéquate face à un sinistre tardif. Les deux contrats peuvent être souscrits auprès du même assureur ou séparément selon les offres du marché.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            La FFA (Fédération Française de l'Assurance) rappelle que la garantie décennale et la RC pro répondent à des régimes juridiques distincts, fondés respectivement sur les articles 1792 et 1240 du Code civil.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 5 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-redo-alt text-yellow-500 mr-2"></i>
+            Comment souscrire une assurance décennale auto-entrepreneur lorsqu'on a déjà été résilié par un précédent assureur ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">
+            Un auto-entrepreneur résilié peut souscrire une nouvelle assurance décennale en faisant appel à un courtier spécialisé qui accède à des assureurs non conventionnels ou à des marchés alternatifs, notamment les Lloyd's de Londres. La résiliation antérieure doit obligatoirement être déclarée.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            Le fichier AGIRA recense les contrats résiliés pour non-paiement ; tout nouvel assureur peut le consulter. Dissimuler une résiliation expose à la nullité du contrat et au rejet d'indemnisation en cas de sinistre. Certains assureurs spécialisés acceptent néanmoins des profils résiliés, sous réserve d'un questionnaire de risque approfondi et parfois d'une prime majorée. Nos experts interviennent précisément sur ces dossiers complexes pour maximiser vos chances d'obtenir une couverture conforme.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            L'article L. 113-2 du Code des assurances impose la déclaration de tout antécédent de résiliation lors d'une nouvelle souscription, sous peine de fausse déclaration sanctionnée par l'article L. 113-8.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 6 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-ban text-yellow-500 mr-2"></i>
+            Quelles activités d'un auto-entrepreneur du bâtiment sont exclues par défaut d'une assurance décennale standard ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">
+            Les contrats décennaux standards excluent généralement les travaux sur ouvrages existants classés ou inscrits aux monuments historiques, les travaux en présence d'amiante, les interventions à l'étranger et certaines activités spécialisées non déclarées lors de la souscription.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            Un auto-entrepreneur réalisant des travaux photovoltaïques intégrés en toiture, de la géothermie ou des fondations spéciales doit vérifier que ces activités figurent explicitement dans les « activités déclarées » de son contrat. Une activité exercée hors du cadre contractuel n'est pas couverte, même si le sinistre survient dans le délai décennal. L'ACPR (Autorité de contrôle prudentiel et de résolution) supervise la conformité des contrats proposés sur le marché français.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            L'article R. 243-1 du Code des assurances encadre les clauses d'exclusion admissibles dans les contrats d'assurance construction obligatoire, limitant leur portée pour protéger les maîtres d'ouvrage.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 7 -->
+      <div class="faq-item border border-gray-200 rounded-xl p-6">
+        <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
+          <span>
+            <i class="fas fa-door-open text-yellow-500 mr-2"></i>
+            Que se passe-t-il pour l'assurance décennale auto-entrepreneur en cas de cessation d'activité ou de radiation de la micro-entreprise ?
+          </span>
+          <span class="faq-arrow">
+            <i class="fas fa-chevron-down"></i>
+          </span>
+        </h3>
+        <div class="faq-answer">
+          <p class="text-base text-gray-700">
+            La garantie décennale reste acquise pour les chantiers réceptionnés pendant la période d'activité, même après radiation de la micro-entreprise. Les dommages survenant dans les dix ans qui suivent chaque réception sont toujours couverts, à condition que le contrat ait été en vigueur à la date de réception.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            La cessation d'activité ne met pas fin aux obligations nées des travaux antérieurs. En revanche, aucune nouvelle attestation ne peut être délivrée pour des chantiers postérieurs à la radiation. L'ancien auto-entrepreneur conserve donc une exposition juridique personnelle pendant dix ans sur chaque ouvrage livré. Il est fortement conseillé de conserver l'intégralité des attestations d'assurance et des documents de réception bien au-delà de la clôture administrative de l'activité.
+          </p>
+          <p class="text-base text-gray-700 mt-3">
+            L'article 1792-4-1 du Code civil précise que l'action en responsabilité décennale se prescrit par dix ans à compter de la réception de l'ouvrage, indépendamment du statut juridique ultérieur du constructeur.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 8 -->
       <div class="faq-item border border-gray-200 rounded-xl p-6">
         <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
           <span>
@@ -465,7 +630,7 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
         </div>
       </div>
 
-      <!-- FAQ 2 -->
+      <!-- FAQ 9 -->
       <div class="faq-item border border-gray-200 rounded-xl p-6">
         <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
           <span>
@@ -483,7 +648,7 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
         </div>
       </div>
 
-      <!-- FAQ 3 -->
+      <!-- FAQ 10 -->
       <div class="faq-item border border-gray-200 rounded-xl p-6">
         <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
           <span>
@@ -501,7 +666,7 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
         </div>
       </div>
 
-      <!-- FAQ 4 — [NOUVEAU] -->
+      <!-- FAQ 11 -->
       <div class="faq-item border border-gray-200 rounded-xl p-6">
         <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
           <span>
@@ -519,7 +684,7 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
         </div>
       </div>
 
-      <!-- FAQ 5 — [NOUVEAU] -->
+      <!-- FAQ 12 -->
       <div class="faq-item border border-gray-200 rounded-xl p-6">
         <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
           <span>
@@ -537,7 +702,7 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
         </div>
       </div>
 
-      <!-- FAQ 6 — [NOUVEAU] -->
+      <!-- FAQ 13 -->
       <div class="faq-item border border-gray-200 rounded-xl p-6">
         <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
           <span>
@@ -555,7 +720,7 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
         </div>
       </div>
 
-      <!-- FAQ 7 — [NOUVEAU] -->
+      <!-- FAQ 14 -->
       <div class="faq-item border border-gray-200 rounded-xl p-6">
         <h3 class="faq-question text-lg font-bold text-gray-900 mb-3">
           <span>
@@ -574,6 +739,8 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
       </div>
 
     </div>
+
+    <div id="faq-pagination" class="flex justify-center mt-8 space-x-2"></div>
 
   </div>
 
@@ -607,7 +774,7 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
       <div class="w-16 h-16 bg-dark/20 rounded-2xl mx-auto mb-6 flex items-center justify-center">
         <i class="fas fa-euro-sign text-3xl text-dark"></i>
       </div>
-      <h2 class="text-4xl font-bold mb-6 text-dark">Obtenez le meilleur prix pour votre décennale</h2>
+      <h2 class="text-4xl font-bold mb-6 text-dark">devis assirance décennale auto-entrepreneur</h2>
       <p class="text-xl mb-8 text-dark/90 max-w-3xl mx-auto leading-relaxed">
         En tant qu'auto-entrepreneur, chaque euro compte. Ne payez pas plus cher que nécessaire pour votre assurance décennale. Comparez et économisez avec nos experts.
       </p>
@@ -641,6 +808,62 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "C'est quoi l'assurance décennale auto-entrepreneur exactement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L'assurance décennale auto-entrepreneur est un contrat couvrant les dommages compromettant la solidité d'un ouvrage ou le rendant impropre à sa destination, survenus dans les dix ans suivant la réception des travaux. Elle protège le maître d'ouvrage, indépendamment de toute faute prouvée. Même sous le régime de la micro-entreprise, le professionnel du bâtiment engage sa responsabilité personnelle sur une décennie entière. L'article 1792 du Code civil pose ce principe de responsabilité de plein droit, qui s'applique sans distinction de statut juridique."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien coûte une assurance décennale auto-entrepreneur selon le métier exercé ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le tarif d'une assurance décennale auto-entrepreneur varie selon l'activité déclarée : il oscille généralement entre 800 et 2 500 euros par an pour un artisan sans antécédent de sinistre, avec un chiffre d'affaires inférieur à 150 000 euros. Un couvreur ou un maçon paiera davantage qu'un peintre, en raison d'une sinistralité statistiquement plus élevée sur les ouvrages porteurs. La déclaration précise des activités conditionne directement le calcul de la prime."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Un auto-entrepreneur nouvellement immatriculé doit-il souscrire sa décennale avant ou après la réception de son premier chantier ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La souscription doit impérativement intervenir avant l'ouverture du chantier, et non à la réception. L'attestation d'assurance décennale doit être remise au maître d'ouvrage dès le début des travaux, sans exception. L'article L. 241-1 du Code des assurances impose la souscription préalable à l'ouverture du chantier."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle différence entre l'assurance décennale auto-entrepreneur et la responsabilité civile professionnelle ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L'assurance décennale auto-entrepreneur couvre les dommages structurels apparus dans les dix ans après réception, tandis que la responsabilité civile professionnelle prend en charge les dommages causés aux tiers pendant l'exécution des travaux, sans délai décennal. Ces deux garanties sont complémentaires et non substituables."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment souscrire une assurance décennale auto-entrepreneur lorsqu'on a déjà été résilié par un précédent assureur ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un auto-entrepreneur résilié peut souscrire une nouvelle assurance décennale en faisant appel à un courtier spécialisé qui accède à des assureurs non conventionnels ou à des marchés alternatifs. La résiliation antérieure doit obligatoirement être déclarée. Dissimuler une résiliation expose à la nullité du contrat et au rejet d'indemnisation en cas de sinistre."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles activités d'un auto-entrepreneur du bâtiment sont exclues par défaut d'une assurance décennale standard ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les contrats décennaux standards excluent généralement les travaux sur ouvrages existants classés ou inscrits aux monuments historiques, les travaux en présence d'amiante, les interventions à l'étranger et certaines activités spécialisées non déclarées lors de la souscription. Une activité exercée hors du cadre contractuel n'est pas couverte, même si le sinistre survient dans le délai décennal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que se passe-t-il pour l'assurance décennale auto-entrepreneur en cas de cessation d'activité ou de radiation de la micro-entreprise ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La garantie décennale reste acquise pour les chantiers réceptionnés pendant la période d'activité, même après radiation de la micro-entreprise. Les dommages survenant dans les dix ans qui suivent chaque réception sont toujours couverts, à condition que le contrat ait été en vigueur à la date de réception. L'ancien auto-entrepreneur conserve une exposition juridique personnelle pendant dix ans sur chaque ouvrage livré."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Suis-je vraiment obligé de prendre une décennale en tant qu'auto-entrepreneur ?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -668,7 +891,7 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
       "name": "Existe-t-il une assurance décennale auto-entrepreneur pas cher ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le prix décennale BTP auto-entrepreneur varie selon les assureurs. Comparer les offres permet de trouver le meilleur rapport qualité-prix adapté à votre activité et votre budget."
+        "text": "Le prix de la décennale BTP auto-entrepreneur varie selon les assureurs. Comparer les offres permet de trouver le meilleur rapport qualité-prix adapté à votre activité et votre budget."
       }
     },
     {
@@ -676,7 +899,7 @@ Prix Assurance Décennale Auto-Entrepreneur  Tarifs moyens par métier (700€-4
       "name": "Comment obtenir un devis assurance décennale auto-entrepreneur rapidement ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "En remplissant un formulaire en ligne, vous pouvez recevoir plusieurs devis personnalisés en moins de 48 heures et choisir l'offre la plus avantageuse."
+        "text": "En remplissant notre formulaire en ligne, vous pouvez recevoir plusieurs devis personnalisés en moins de 48 heures et choisir l'offre la plus avantageuse."
       }
     },
     {

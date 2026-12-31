@@ -7,16 +7,16 @@
 @section('meta_keywords', 'assurance décennale couvreur, responsabilité décennale toiture, garantie décennale charpente, obligation décennale artisan toiture, attestation décennale couvreur, garantie décennale étanchéité, dommages ouvrage toiture, garantie décennale travaux toiture, sinistre décennal toiture, couverture décennale professionnel bâtiment')
 
 @section('canonical')
-<link rel="canonical" href="https://www.lassurance-garantie-decennale.fr/garantie-decennale-toiture">
+<link rel="canonical" href="https://lassurance-garantie-decennale.fr/garantie-decennale-toiture/">
 <meta name="robots" content="index, follow">
 @endsection
 
 @section('og_meta')
 <meta property="og:title" content="Garantie décennale toiture : ce que tout professionnel doit savoir" />
 <meta property="og:description" content="Obligations légales, travaux couverts, exclusions et procédure de souscription : notre guide complet sur la garantie décennale toiture pour les professionnels du bâtiment." />
-<meta property="og:url" content="https://lassurance-garantie-decennale.fr/garantie-decennale-toiture" />
+<meta property="og:url" content="https://lassurance-garantie-decennale.fr/garantie-decennale-toiture/" />
 <meta property="og:type" content="website" />
-<meta property="og:image" content="https://lassurance-garantie-decennale.fr/images/garantie-decennale-toiture.jpg" />
+<meta property="og:image" content="https://lassurance-garantie-decennale.fr/images/garantie-decennale-toiture.jpg/" />
 @endsection
 
 @section('content-toiture')
@@ -728,7 +728,7 @@
       "headline": "Garantie décennale toiture : obligations, couverture et devis",
       "description": "Tout savoir sur la garantie décennale toiture : obligations légales, travaux couverts, exclusions et comment obtenir votre attestation. Devis gratuit en ligne.",
       "inLanguage": "fr",
-      "url": "https://www.lassurance-garantie-decennale.fr/garantie-decennale-toiture",
+      "url": "https://lassurance-garantie-decennale.fr/garantie-decennale-toiture/",
       "author": {
         "@type": "Organization",
         "name": "Aksam Assurance"
@@ -738,10 +738,10 @@
         "name": "Aksam Assurance",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.lassurance-garantie-decennale.fr/image/logo.png"
+          "url": "https://lassurance-garantie-decennale.fr/image/logo.png"
         }
       },
-      "image": "https://lassurance-garantie-decennale.fr/images/garantie-decennale-toiture.jpg"
+      "image": "https://lassurance-garantie-decennale.fr/images/garantie-decennale-toiture.jpg/"
     },
     {
       "@type": "FAQPage",

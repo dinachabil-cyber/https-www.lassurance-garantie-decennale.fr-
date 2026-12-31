@@ -7,7 +7,7 @@
 @section('meta_keywords', 'assurance décennale maçon, assurance décennale gros œuvre, garantie décennale maçonnerie, tarif assurance décennale gros œuvre.')
 
 @section('canonical')
-<link rel="canonical" href="https://www.lassurance-garantie-decennale.fr/assurance-decennale-macon">
+<link rel="canonical" href="https://lassurance-garantie-decennale.fr/assurance-decennale-macon/">
 @endsection
 
 @section('og_meta')
@@ -15,7 +15,7 @@
 <meta property="og:description" content="Spécialiste de l'assurance décennale pour les travaux de maçonnerie et de gros œuvre. Protégez votre entreprise contre les risques structurels. Devis gratuit.">
 <meta property="og:keywords" content="assurance décennale maçon, assurance décennale gros œuvre, garantie décennale maçonnerie, tarif assurance décennale gros œuvre.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://www.lassurance-garantie-decennale.fr/assurance-decennale-macon">
+<meta property="og:url" content="https://lassurance-garantie-decennale.fr/assurance-decennale-macon/">
 @endsection
 
 

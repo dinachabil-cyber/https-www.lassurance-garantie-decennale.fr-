@@ -11,15 +11,15 @@ assurance décennale en ligne, devis assurance décennale en ligne, souscription
 @endsection
 
 @section('canonical')
-<link rel="canonical" href="https://www.lassurance-garantie-decennale.fr">
+<link rel="canonical" href="https://lassurance-garantie-decennale.fr/">
 @endsection
 
 @section('og_meta')
 <meta property="og:title" content="Assurance Décennale en Ligne : Devis Gratuit et Attestation Express">
 <meta property="og:description" content="Souscrivez votre assurance décennale en ligne en quelques clics. Devis instantané, tarifs négociés, attestation provisoire express. Tous métiers du bâtiment couverts.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://www.lassurance-garantie-decennale.fr">
-<meta property="og:image" content="https://www.lassurance-garantie-decennale.fr/image/assurance-decinale.jpg">
+<meta property="og:url" content="https://lassurance-garantie-decennale.fr/">
+<meta property="og:image" content="https://lassurance-garantie-decennale.fr/image/assurance-decinale.jpg/">
 @endsection
 
 @section('contentform')
@@ -307,7 +307,7 @@ assurance décennale en ligne, devis assurance décennale en ligne, souscription
                                             <span class="text-gray-700 text-base">
 
                                                 <a class="text-primary-900 underline hover:text-primary hover:no-underline transition-colors"
-                                                    href="{{ url('prix-assurance-decennale-auto-entrepreneur') }}">Décennale
+                                                    href="{{ url('assurance-decennale-auto-entrepreneur') }}">Décennale
                                                     auto-entrepreneur.</a>
 
                                                 <span class="block text-xs text-gray-500 mt-1">Cotisations ajustées à
@@ -569,7 +569,7 @@ assurance décennale en ligne, devis assurance décennale en ligne, souscription
 
                                             <span class="text-gray-700 text-base"><a
                                                     class="text-primary-900 underline hover:text-primary hover:no-underline transition-colors"
-                                                    href="{{ url('prix-assurance-decennale-auto-entrepreneur') }}">Assurance
+                                                    href="{{ url('assurance-decennale-auto-entrepreneur') }}">Assurance
                                                     décennale corps d'état secondaires.</a>
 
                                                 <span class="block text-xs text-gray-500 mt-1">Plomberie, chauffage,
@@ -1365,7 +1365,7 @@ assurance décennale en ligne, devis assurance décennale en ligne, souscription
 
              <!-- Partenaires section -->
 				<div class="mt-10 mb-2">
-					<h3 class="text-center text-sm font-semibold uppercase tracking-widest text-gray-400 mb-6">Nos compagnies partenaires</h3>
+					<h3 class="text-center text-2xl lg:text-3xl font-bold text-gradient mb-16">Nos compagnies partenaires</h3>
 					<div class="partenaires-carousel-wrapper">
 						<div class="partenaires-carousel-track">
 							<!-- Logos originaux -->
@@ -1409,6 +1409,37 @@ assurance décennale en ligne, devis assurance décennale en ligne, souscription
 						</div>
 					</div>
 				</div>		 
+        <!-- Pages internes section -->
+				@php
+					$pagesInternes = [
+						['url' => '/assurance-decennale-plombier-chauffagiste', 'icon' => 'fa-wrench', 'titre' => 'Plombier chauffagiste', 'texte' => 'Assurance décennale plomberie & chauffage'],
+						['url' => '/assurance-decennale-macon', 'icon' => 'fa-trowel-bricks', 'titre' => 'Maçon', 'texte' => 'Assurance décennale maçonnerie & gros œuvre'],
+						['url' => '/assurance-decennale-electricien', 'icon' => 'fa-bolt', 'titre' => 'Électricien', 'texte' => 'Assurance décennale électricité'],
+						['url' => '/assurance-decennale-auto-entrepreneur', 'icon' => 'fa-user-tie', 'titre' => 'Auto-entrepreneur', 'texte' => 'Prix assurance décennale micro-entreprise'],
+						['url' => '/garantie-decennale-toiture', 'icon' => 'fa-house-chimney', 'titre' => 'Couvreur / Toiture', 'texte' => 'Garantie décennale toiture & couverture'],
+						['url' => '/assurance-decennale-resilie-non-paiement', 'icon' => 'fa-file-circle-exclamation', 'titre' => 'Résilié non-paiement', 'texte' => 'Retrouver une assurance après résiliation'],
+						['url' => '/assurance-decennale-reprise-du-passe', 'icon' => 'fa-clock-rotate-left', 'titre' => 'Reprise du passé', 'texte' => 'Couvrir vos chantiers antérieurs'],
+						['url' => '/qualification-certification-btp', 'icon' => 'fa-certificate', 'titre' => 'Qualification BTP', 'texte' => 'Qualification & certification BTP'],
+					];
+				@endphp
+				<div class="mt-10 mb-12">
+					<h3 class="text-center text-2xl lg:text-3xl font-bold text-gradient mb-16">Assurance décennale pour:</h3>
+					<div class="pages-carousel-wrapper">
+						<div class="pages-carousel-track">
+							{{-- Liste dupliquée pour la boucle infinie --}}
+							@foreach (array_merge($pagesInternes, $pagesInternes) as $i => $page)
+								<a href="{{ url($page['url']) }}" class="pages-carousel-item" @if ($i >= count($pagesInternes)) aria-hidden="true" tabindex="-1" @endif>
+									<span class="pages-carousel-icon"><i class="fas {{ $page['icon'] }}"></i></span>
+									<span class="pages-carousel-text">
+										<span class="pages-carousel-title mb-2">{{ $page['titre'] }}</span>
+										<span class="pages-carousel-desc">{{ $page['texte'] }}</span>
+									</span>
+									<i class="fas fa-arrow-right pages-carousel-arrow"></i>
+								</a>
+							@endforeach
+						</div>
+					</div>
+				</div>
         </div>
     </section>
 

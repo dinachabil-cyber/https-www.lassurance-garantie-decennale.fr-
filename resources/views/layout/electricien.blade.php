@@ -7,7 +7,7 @@
 @section('meta_keywords', 'assurance décennale électricien, décennale électricien en ligne, devis assurance décennale électricien, garantie décennale électricien tarif, assurance décennale électricien prix')
 
 @section('canonical')
-<link rel="canonical" href="https://www.lassurance-garantie-decennale.fr/assurance-decennale-electricien">
+<link rel="canonical" href="https://lassurance-garantie-decennale.fr/assurance-decennale-electricien/">
 @endsection
 
 @section('og_meta')
@@ -15,7 +15,7 @@
 <meta property="og:description" content="Comparez les meilleures assurances décennales pour électricien. Devis gratuit, sans engagement, attestation rapide.">
 <meta property="og:keywords" content="assurance décennale électricien, décennale électricien en ligne, devis assurance décennale électricien, garantie décennale électricien tarif, assurance décennale électricien prix">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://www.lassurance-garantie-decennale.fr/assurance-decennale-electricien">
+<meta property="og:url" content="https://lassurance-garantie-decennale.fr/assurance-decennale-electricien/">
 @endsection
 
 
