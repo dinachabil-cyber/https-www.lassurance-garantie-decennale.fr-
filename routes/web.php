@@ -47,6 +47,11 @@ Route::get('/assurance-decennale-plombier', function () {
     return view('layout.plombier');
 });
 
+Route::get('/assurance-decennale-plombier-chauffagiste', function () {
+
+    return view('layout.plombier');
+});
+
 Route::get('/assurance-decennale-macon', function () {
 
     return view('layout.maçon');
@@ -56,18 +61,41 @@ Route::get('/assurance-decennale-electricien', function () {
     return view('layout.electricien');
 });
 
-Route::get('/prix-assurance-decennale-auto-entrepreneur', function () {
+Route::get('/qualification-certification-btp', function () {
+
+    return view('layout.qualification-btp');
+});
+
+Route::get('/garantie-decennale-toiture', function () {
+
+    return view('layout.toiture');
+});
+
+Route::get('/assurance-decennale-carrelage', function () {
+
+    return view('layout.carrelage');
+});
+
+Route::get('/prix-assurance-decennale', function () {
+
+    return view('layout.prix-assurance-decennale');
+});
+
+Route::get('/assurance-decennale-auto-entrepreneur', function () {
 
     return view('layout.entrepreneur');
 });
 
  
 Route::post('/', 'App\Http\Controllers\HomeController@store');
-Route::post('/prix-assurance-decennale-auto-entrepreneur', 'App\Http\Controllers\HomeController@entrepreneur');
+Route::post('/prix-assurance-decennale', 'App\Http\Controllers\HomeController@prixAssuranceDecennale');
+Route::post('/assurance-decennale-auto-entrepreneur', 'App\Http\Controllers\HomeController@entrepreneur');
 Route::post('/assurance-decennale-macon', 'App\Http\Controllers\HomeController@macon');
 Route::post('/assurance-decennale-electricien', 'App\Http\Controllers\HomeController@electricien');
 Route::post('/assurance-decennale-resilie-non-paiement', 'App\Http\Controllers\HomeController@resilie');
 Route::post('/assurance-decennale-reprise-du-passe', 'App\Http\Controllers\HomeController@reprise');
+Route::post('/garantie-decennale-toiture', 'App\Http\Controllers\HomeController@toiture');
+Route::post('/assurance-decennale-carrelage', 'App\Http\Controllers\HomeController@carrelage');
 
 
 
